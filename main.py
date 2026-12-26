@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """AI Boss one-line entry for make.fun (<=200 chars).
 
-Blind-test winner 4:0, 110 chars: debug endpoint, raccoon,
-security listing a new hire.
+Ten-round polish winner, 160 chars: port 8080, Mara raccoon,
+managed chaos.
 """
 import os
 
 ENTRY = (
-    "Overseer Vault-3, I left a debug endpoint open 26 hours, a raccoon "
-    "found it, and security listed a 'new hire.'"
+    "AI boss, I left port 8080 exposed 38 hours, costing $5; Mara, "
+    "raisin-seeking raccoon, filed 2 fraudulent tickets to hide her "
+    "stash—so hire me for managed chaos."
 )
 MAX_CHARS = 200
 
